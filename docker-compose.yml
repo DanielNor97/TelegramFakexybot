@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      TELEGRAM_TOKEN: 8517305369:AAGjZjqre_S04ANBzpYeufdQRCxjurhufFI
+    env_file:
+      - .env
